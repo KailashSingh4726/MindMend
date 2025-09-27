@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🧠 MindMend – Check In</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 MindMend</h1>
+      <p class="subtitle">Check in. Breathe. Feel seen.</p>
+    </header>
+
+    <main>
+      <section class="checkin">
+        <h2>How are you feeling today?</h2>
+       <div class="mood-buttons">
+     <button class="mood-btn" data-mood="😊">😊 Happy</button>
+     <button class="mood-btn" data-mood="😐">😐 Neutral</button>
+     <button class="mood-btn" data-mood="😞">😞 Sad</button>
+     <button class="mood-btn" data-mood="😫">😫 Stressed</button>
+     <button class="mood-btn" data-mood="😰">😰 Overwhelmed</button>
+     </div>
+
+        <button id="submitBtn" class="submit-btn">Submit & Save</button>
+      </section>
+
+      <section class="results hidden">
+        <h3>Your Mood Today:</h3>
+        <div id="moodDisplay" class="mood-display"></div>
+        <p id="tipText"></p>
+        <button id="viewTrendsBtn" class="btn">View My Trends</button>
+      </section>
+
+      <section class="trends hidden">
+        <h3>📊 Mood Trends This Week</h3>
+        <canvas id="trendChart" width="400" height="200"></canvas>
+        <button id="backBtn" class="btn">Back to Check-In</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built with ❤️ for every student who's ever said "I'm okay"... even when they’re not.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
